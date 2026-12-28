@@ -7,7 +7,7 @@
 当前本地开发版为 v0.8.3，可在插件管理中从本地目录安装：
 
 ```text
-D:\Programs\AppLab\DSH-suggestions
+<本地目录>\DSH-suggestions
 ```
 
 本地安装包：[`artifacts/dsh-suggestions-0.8.3.tgz`](artifacts/dsh-suggestions-0.8.3.tgz)。
@@ -17,13 +17,13 @@ GitHub 已发布版为 v0.7.0：
 **Desktop**：在插件管理中从 GitHub 安装，填写：
 
 ```text
-github:LUMIAO9527/DSH-suggestions#v0.7.0
+github:luirai/DSH-suggestions#v0.7.0
 ```
 
 **Web / CLI**：
 
 ```sh
-dsh plugin --profile web add github:LUMIAO9527/DSH-suggestions#v0.7.0
+dsh plugin --profile web add github:luirai/DSH-suggestions#v0.7.0
 ```
 
 ## 使用
